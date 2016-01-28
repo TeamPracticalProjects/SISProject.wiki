@@ -8,3 +8,5 @@ This wiki will have tips and tricks that we pick up as we work with the code or 
 
 [Some Interesting Questions](./Some-Interesting-Questions)
 
+[Design Philosophy](./Design-Philosophy)
+
