@@ -10,3 +10,5 @@ This wiki will have tips and tricks that we pick up as we work with the code or 
 
 [Design Philosophy](./Design-Philosophy)
 
+[Notes on the Firmware](./Notes-On-Firmware)
+
