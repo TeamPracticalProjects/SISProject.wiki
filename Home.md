@@ -12,3 +12,5 @@ This wiki will have tips and tricks that we pick up as we work with the code or 
 
 [Notes on the Firmware](./Notes-On-Firmware)
 
+[Sensor Reception](./Sensor-Reception)
+
