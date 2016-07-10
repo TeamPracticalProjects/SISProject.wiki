@@ -7,7 +7,7 @@ We have experimented with the following, but do not have concrete recommendation
 
 If you want to perform your own tests, then we have some recommendations.
 
-Use * our test code. This code runs with the Debug SIS client web site.
+Use our test code. This code runs with the Debug SIS client web site.
 * Use our code ReceiveTest.ino instead of the regular SIS code. This code provides more data on sensor code reception.
 * Use our code TestBeacon.ino running with a small transmitter so that you always know exactly how many codes are sent out for each test run.
 * Make sure your body is at least five feet from the receiving antennas as your body position can affect the reception.
